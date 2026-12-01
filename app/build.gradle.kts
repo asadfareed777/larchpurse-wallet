@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.asadfareed.vaulta"
+    namespace = "com.asadfareed.larchpurse"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.asadfareed.vaulta"
+        applicationId = "com.asadfareed.larchpurse"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

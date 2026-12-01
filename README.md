@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Vaulta: fintech digital wallet for Android" width="100%"/>
+  <img src="docs/banner.png" alt="Larchpurse: fintech digital wallet for Android" width="100%"/>
 </p>
 
-<h1 align="center">Vaulta: Digital Wallet for Android</h1>
+<h1 align="center">Larchpurse: Digital Wallet for Android</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white"/>
@@ -13,20 +13,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/asadfareed777/vaulta-wallet/releases/latest">
+  <a href="https://github.com/asadfareed777/larchpurse-wallet/releases/latest">
     <img src="https://img.shields.io/badge/Download-APK-3DDC97?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
   </a>
   &nbsp;
-  <a href="https://github.com/asadfareed777/vaulta-wallet/actions/workflows/android.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/asadfareed777/vaulta-wallet/android.yml?branch=main&style=for-the-badge&label=CI" alt="CI status"/>
+  <a href="https://github.com/asadfareed777/larchpurse-wallet/actions/workflows/android.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/asadfareed777/larchpurse-wallet/android.yml?branch=main&style=for-the-badge&label=CI" alt="CI status"/>
   </a>
 </p>
 
-Vaulta is a fintech wallet app built to show how a production Android codebase is organised. It covers a real-time balance dashboard, peer-to-peer transfers with validation, spending analytics drawn with custom Compose charts, and card controls. The UI is built entirely in Jetpack Compose on a Clean Architecture core with unit tests.
+Larchpurse is a fintech wallet app built to show how a production Android codebase is organised. It covers a real-time balance dashboard, peer-to-peer transfers with validation, spending analytics drawn with custom Compose charts, and card controls. The UI is built entirely in Jetpack Compose on a Clean Architecture core with unit tests.
 
 ## Demo
 
-<p align="center"><img src="docs/demo.gif" alt="Vaulta demo" width="320"/></p>
+<p align="center"><img src="docs/demo.gif" alt="Larchpurse demo" width="320"/></p>
 
 ## Screens
 
@@ -45,7 +45,7 @@ Vaulta is a fintech wallet app built to show how a production Android codebase i
 ## Architecture
 
 ```
-app/src/main/java/com/asadfareed/vaulta
+app/src/main/java/com/asadfareed/larchpurse
 ├── core/            # design system (theme, colors) & formatters
 ├── domain/          # pure Kotlin: models, repository contract, use cases
 │   ├── model/
@@ -77,8 +77,8 @@ app/src/main/java/com/asadfareed/vaulta
 ## Getting started
 
 ```bash
-git clone https://github.com/asadfareed777/vaulta-wallet.git
-cd vaulta-wallet
+git clone https://github.com/asadfareed777/larchpurse-wallet.git
+cd larchpurse-wallet
 ./gradlew assembleDebug      # build
 ./gradlew testDebugUnitTest  # run unit tests
 ```

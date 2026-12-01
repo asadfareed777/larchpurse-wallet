@@ -2,13 +2,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
-        android:name=".VaultaApp"
+        android:name=".LarchpurseApp"
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Vaulta.Splash">
+        android:theme="@style/Theme.Larchpurse.Splash">
 
         <activity
             android:name=".MainActivity"

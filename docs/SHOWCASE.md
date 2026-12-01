@@ -1,4 +1,4 @@
-# Showcase kit for Vaulta
+# Showcase kit for Larchpurse
 
 ## Images
 | File | Use |
@@ -10,9 +10,9 @@
 
 ## LinkedIn post
 
-> 💳 **New portfolio project: Vaulta, a fintech digital wallet for Android**
+> 💳 **New portfolio project: Larchpurse, a fintech digital wallet for Android**
 >
-> I built Vaulta to show how I structure production fintech apps:
+> I built Larchpurse to show how I structure production fintech apps:
 >
 > ✅ Real-time balance dashboard driven by Room + Kotlin Flow
 > ✅ P2P transfers with domain-level validation (limits, insufficient funds)
@@ -22,12 +22,12 @@
 >
 > Money is stored as minor units (Long) throughout, so there are no floating-point surprises in balances.
 >
-> Code 👉 https://github.com/asadfareed777/vaulta-wallet
+> Code 👉 https://github.com/asadfareed777/larchpurse-wallet
 >
 > #AndroidDev #JetpackCompose #Kotlin #Fintech #CleanArchitecture #MobileDevelopment
 
 ## LinkedIn "Projects" entry
-**Vaulta: Fintech Digital Wallet (Android)**
+**Larchpurse: Fintech Digital Wallet (Android)**
 Fintech wallet app built with Kotlin and Jetpack Compose on Clean Architecture. Features a reactive balance dashboard, validated P2P transfers, Canvas-drawn spending analytics and card management. Tech: Kotlin, Compose, Material 3, Hilt, Room, Coroutines/Flow, JUnit, GitHub Actions.
 
 ## Fiverr portfolio item
